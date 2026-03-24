@@ -11,3 +11,4 @@ class LightImageNode extends LightNode {
         this.strategy = strategy; // об'єкт стратегії
     }
 
+
